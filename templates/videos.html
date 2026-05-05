@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mythology | Videos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="videos.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 80px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: #0a0a0a;
+  border-bottom: 1px solid #222;
+}
+
+.brand {
+  color: #d4af37;
+  letter-spacing: 2px;
+}
+
+nav a {
+  margin-left: 30px;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav .active {
+  color: #d4af37;
+}
+
+/* HERO */
+.hero {
+  padding: 80px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+}
+
+.hero p {
+  color: #aaa;
+  margin-top: 10px;
+  max-width: 600px;
+}
+
+/* VIDEO GRID */
+.video-grid {
+  padding: 0 80px 100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+.video-card {
+  position: relative;
+  text-decoration: none;
+  border: 1px solid #1c1c1c;
+  background: #0b0b0b;
+  overflow: hidden;
+}
+
+.video-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  opacity: 0.85;
+}
+
+.video-card::after {
+  content: "▶";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 50px;
+  color: #d4af37;
+  opacity: 0.9;
+}
+
+.videocard:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 30px rgba(212,175,55,0.2);
+    border-color: #d4af37;
+}
+
+.video-info {
+  padding: 20px;
+}
+
+.video-info span {
+  font-size: 12px;
+  color: #d4af37;
+  letter-spacing: 1px;
+}
+
+.video-info h3 {
+  font-family: 'Playfair Display', serif;
+  margin-top: 8px;
+  color: #ffffff;
+}
+
+/* FOOTER */
+.footer {
+  border-top: 1px solid #222;
+  padding: 60px 80px 30px;
+  background: #050505;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.footer h4 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.footer p, .footer a {
+  color: #aaa;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 12px;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar, .hero, .video-grid, .footer {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="brand">✦ MYTHOLOGY</div>
+  <nav>
+    <a href="#" onclick="window.location.href='/stories'">Stories</a>
+    <a class="active" href="#" onclick="window.location.href='/videos'">Videos</a>
+    <a href="#" onclick="window.location.href='/myth-fact'">Myth vs Fact</a>
+    <a href="#" onclick="window.location.href='/profile'">Profile</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1><b>Mythology Videos</b></h1>
+  <p>Watch timeless stories, divine legends, and ancient wisdom come alive.</p>
+</section>
+
+<!-- VIDEO GRID -->
+<section class="video-grid">
+
+  <a class="video-card" href="https://www.youtube.com/watch?v=3yKw8Qmtj7g" target="_blank">
+    <img src="static/Ram setu.jpg">
+    <div class="video-info">
+      <span>LORD RAMA</span>
+      <h3>The Ram Setu Explained</h3>
+    </div>
+  </a>
+
+  <a class="video-card" href="https://www.youtube.com/watch?v=aWFZELIwXpU" target="_blank">
+    <img src="static/Mahabhart.jpg">
+    <div class="video-info">
+      <span>LORD KRISHNA</span>
+      <h3>Mahabharata: Complete Story</h3>
+    </div>
+  </a>
+
+  <a class="video-card" href="https://www.youtube.com/watch?v=mouy6ZdwPos" target="_blank">
+    <img src="static/Samudra manthan.jpg">
+    <div class="video-info">
+      <span>LORD VISHNU</span>
+      <h3>Samudra Manthan</h3>
+    </div>
+  </a>
+
+  <a class="video-card" href="https://www.youtube.com/watch?v=Z5bY0YI6b2g" target="_blank">
+    <img src="static/Vimans.jpg">
+    <div class="video-info">
+      <span>ANCIENT TECHNOLOGY</span>
+      <h3>Vimanas: Ancient Flying Machines</h3>
+    </div>
+  </a>
+
+  <a class="video-card" href="https://www.youtube.com/watch?v=hOBrdKiKp7Q" target="_blank">
+    <img src="static/Hanuman.jpg">
+    <div class="video-info">
+      <span>LORD HANUMAN</span>
+      <h3>Hanuman: Symbol of Strength</h3>
+    </div>
+  </a>
+
+<a class="video-card" href="https://www.youtube.com/watch?v=rHq0uCcQh2s" target="_blank">
+    <img src="static/Saraswati.jpg">
+    <div class="video-info">
+      <span>LORDESS Saraswati</span>
+      <h3>Saraswati: The River Goddess</h3>
+    </div>
+  </a>  
+
+  <a class="video-card" href="https://www.youtube.com/watch?v=H2kk3DwScAg" target="_blank">
+    <img src="static/Dwarka.jpg">
+    <div class="video-info">
+      <span>LORD KRISHNA</span>
+      <h3>The Underwater City of Dwarka</h3>
+    </div>
+    </a>
+
+    <a class="video-card" href="https://www.youtube.com/watch?v=VkG5dZua_qMS" target="_blank">
+    <img src="static/Jagannath.jpg">
+    <div class="video-info">
+      <span>LORD JAGANNATH</span>
+      <h3>The Mystery of Jagannath Ratha Yatra</h3>
+    </div>
+    </a>
+    
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+
+    <div>
+      <h4>MYTHOLOGY</h4>
+      <p>Immersive mythology through stories and videos.</p>
+    </div>
+
+    <div>
+      <h4>Support</h4>
+      <p>Email: <a href="mailto:support@mythos.com">support@mythos.com</a></p>
+    </div>
+    <div>
+      <h4>Follow Us</h4>
+      <p><a href="#">Facebook</a></p>
+      <p><a href="#">Twitter</a></p>
+      <p><a href="#">Instagram</a></p>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Mythos. All rights reserved.
+  </div>
+</footer>
+<script>
+    // Scroll reveal animation
+    const reveals = document.querySelectorAll(".reveal");
+
+    window.addEventListener("scroll", () => {
+        reveals.forEach((el) => {
+            const windowHeight = window.innerHeight;
+            const elementTop = el.getBoundingClientRect().top;
+            const revealPoint = 100;
+
+            if (elementTop < windowHeight - revealPoint) {
+                el.classList.add("active");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

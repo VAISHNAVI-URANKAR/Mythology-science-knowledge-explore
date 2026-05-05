@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mythology | Stories</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; color: #fff; font-family: 'Inter', sans-serif; }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 25px 80px;
+      border-bottom: 1px solid #222;
+      background: #0a0a0a;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      align-items: center;
+    }
+
+    .brand { color: #d4af37; letter-spacing: 2px; cursor: pointer; }
+
+    nav {
+      display: flex;
+      align-items: center;
+    }
+
+    nav a {
+      margin-left: 25px;
+      color: #aaa;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav .active { color: #d4af37; }
+
+    .search-box input {
+      padding: 8px 14px;
+      border-radius: 20px;
+      border: 1px solid #333;
+      background: #111;
+      color: #eee;
+      outline: none;
+      font-size: 14px;
+      width: 180px;
+      margin-left: 25px;
+    }
+
+    .profile-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #d4af37;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      margin-left: 25px;
+    }
+
+    .hero { padding: 120px 80px 40px; }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+    }
+
+    .hero p { color: #aaa; margin-top: 10px; }
+
+    .grid {
+      padding: 0 80px 100px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 40px;
+    }
+
+    .card {
+      background: #0b0b0b;
+      border: 1px solid #1c1c1c;
+      transition: 0.3s;
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content { padding: 25px; }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 10px 30px rgba(212,175,55,0.2);
+      border-color: #d4af37;
+    }
+
+    .tag { color: #d4af37; font-size: 12px; }
+
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      margin: 12px 0;
+    }
+
+    .card p { font-size: 14px; color: #aaa; }
+
+    .card a {
+      display: inline-block;
+      margin-top: 15px;
+      color: #d4af37;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .footer {
+      border-top: 1px solid #222;
+      padding: 60px 80px 30px;
+      background: #050505;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="brand" onclick="window.location.href='/home'">✦ MYTHOLOGY</div>
+
+  <nav>
+    <a class="active" href="/stories">Stories</a>
+    <a href="/videos">Videos</a>
+    <a href="/myth-fact">Myth vs Fact</a>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search stories..." />
+    </div>
+
+    <!-- Profile Icon -->
+    <div class="profile-icon" onclick="window.location.href='/profile'">
+      {{ name[0] }}
+    </div>
+
+    <!-- Logout -->
+    <a href="/logout">Logout</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Mythology Stories</h1>
+  <p>Explore ancient tales where gods walked among mortals and legends were born.</p>
+</section>
+
+<section class="grid">
+
+  <div class="card story">
+    <img src="/static/Ram setu.jpg">
+    <div class="card-content">
+      <span class="tag">LORD RAMA</span>
+      <h3>Ram Setu: The Bridge to Lanka</h3>
+      <p>In the ancient epic Ramayana, Lord Rama needed to rescue his wife Sita...</p>
+      <a href="/ramseturead">READ STORY →</a>
+    </div>
+  </div>
+
+  <div class="card story">
+    <img src="/static/Mahabhart.jpg">
+    <div class="card-content">
+      <span class="tag">LORD KRISHNA</span>
+      <h3>The Mahabharata War</h3>
+      <p>The Kurukshetra war described in Mahabharata...</p>
+      <a href="/mahabharatread">READ STORY →</a>
+    </div>
+  </div>
+
+  <div class="card story">
+    <img src="/static/Samudra manthan.jpg">
+    <div class="card-content">
+      <span class="tag">LORD VISHNU</span>
+      <h3>Samudra Manthan</h3>
+      <p>The churning of the ocean story...</p>
+      <a href="/samudramanthanread">READ STORY →</a>
+    </div>
+  </div>
+
+  <div class="card story">
+    <img src="/static/Vimans.jpg">
+    <div class="card-content">
+      <span class="tag">Ancient India</span>
+      <h3>Vimanas</h3>
+      <p>Ancient flying machines described in Sanskrit texts...</p>
+      <a href="/vimansread">READ STORY →</a>
+    </div>
+  </div>
+
+  <div class="card story">
+    <img src="/static/Hanuman.jpg">
+    <div class="card-content">
+      <span class="tag">LORD HANUMAN</span>
+      <h3>Hanuman and the Sun</h3>
+      <p>Hanuman mistook the sun for a fruit...</p>
+      <a href="/hamunaread">READ STORY →</a>
+    </div>
+  </div>
+
+  <div class="card story">
+    <img src="/static/Saraswati.jpg">
+    <div class="card-content">
+      <span class="tag">Lost River</span>
+      <h3>Saraswati River</h3>
+      <p>The lost river of India...</p>
+      <a href="/saraswatiread">READ STORY →</a>
+    </div>
+  </div>
+
+  <div class="card story">
+    <img src="/static/Dwarka.jpg">
+    <div class="card-content">
+      <span class="tag">LORD KRISHNA</span>
+      <h3>Dwarka</h3>
+      <p>The underwater city of Dwarka...</p>
+      <a href="/dwarkaread">READ STORY →</a>
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    © 2026 Mythology Science Knowledge Explore. All rights reserved.
+  </div>
+</footer>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const stories = document.querySelectorAll(".story");
+
+searchInput.addEventListener("keyup", function () {
+  const value = this.value.toLowerCase();
+  stories.forEach((story) => {
+    const text = story.innerText.toLowerCase();
+    story.style.display = text.includes(value) ? "" : "none";
+  });
+});
+</script>
+
+</body>
+</html>

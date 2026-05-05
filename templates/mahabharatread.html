@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mythology | Sacred Stories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background:#0b0b0b;
+      color:#eaeaea;
+      line-height:1.7;
+    }
+    header{
+      padding:30px 60px;
+      border-bottom:1px solid #222;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    header h1{
+      font-family:'Cinzel',serif;
+      color:#d4af37;
+      letter-spacing:2px;
+      margin:0;
+    }
+    nav a{
+      color:#bbb;
+      margin-left:25px;
+      text-decoration:none;
+      font-size:14px;
+    }
+    nav a:hover{color:#d4af37;}
+
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:60px 30px;
+    }
+    .story{
+      min-height:100vh; /* full page feel */
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      margin-bottom:0;
+      padding:80px 0;
+      opacity:0;
+      transform:translateY(40px);
+      transition:all 0.8s ease;
+    }
+
+    /* FULL PAGE STORY (default) */
+    .story.full{
+      min-height:100vh;
+    }
+
+    /* HALF PAGE STORY (split layout) */
+    .story.half{
+      min-height:50vh;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    @media(max-width:768px){
+      .story.half{
+        grid-template-columns:1fr;
+      }
+    }
+
+    /* Half-page variant */
+    .story.half{
+      min-height:50vh;
+    }
+    .story.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+    .story img{
+      width:100%;
+      max-height:380px;
+      object-fit:cover;
+      border-radius:10px;
+      margin:25px 0;
+    }
+    .story h2{
+      font-family:'Cinzel',serif;
+      font-size:32px;
+      color:#d4af37;
+      margin-bottom:10px;
+    }
+    .story h4{
+      color:#999;
+      font-weight:400;
+      margin-top:0;
+    }
+
+    .image-grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:20px;
+      padding:60px 0;
+    }
+     .image-grid img{
+      width: 100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:10px;
+     }
+
+    .card-content {
+    padding: 25px;
+    align-items: vertical;
+    }
+    
+
+    footer{
+      border-top:1px solid #222;
+      padding:40px;
+      text-align:center;
+      color:#777;
+      font-size:14px;
+    }
+    footer span{color:#d4af37;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 href="#" onclick="window.location.href='/home'">MYTHOLOGY</h1>
+  <nav>
+    <a href="#" onclick="window.location.href='/stories'">Stories</a>
+    <a href="#" onclick="window.location.href='/videos'">Videos</a>
+    <a href="#" onclick="window.location.href='/mythfact'">Myth vs Fact</a>
+    <a href="#" onclick="window.location.href='/profile'">Profile</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="story full">
+    <div>
+      <h2><a href="https://en.wikipedia.org/wiki/Mahabharata" style="color:#d4af37; text-decoration:none;">The Mahabharata War</a></h2>
+      <h4>The Great War That Shaped Dharma</h4>
+      <img src="static/Mahabhart.jpg" alt="Mahabharata War">
+    </div>
+    <h4>Mythological story</h4>
+    <div>
+      <p>In Hindu mythology, the Kurukshetra War is the central conflict of the epic Mahabharata, fought between two groups of cousins, the Pandavas and the Kauravas,
+         over the rightful rule of the kingdom of Hastinapura. The battle took place on the sacred land of Kurukshetra and lasted for eighteen days, involving millions of warriors, kings, and powerful heroes.
+          Before the battle began, Krishna delivered the spiritual teachings of the Bhagavad Gita to Arjuna, explaining duty, righteousness, and the nature of life and the universe. During the war, 
+          warriors used powerful divine weapons called astras, which were believed to possess immense destructive power granted by the gods. The war ultimately ended with the victory of the Pandavas 
+          but caused massive destruction and loss of life, symbolizing the eternal struggle between dharma (righteousness) and adharma (injustice) in the universe.</p>
+
+<h4>Scientific Interpretation:</h4>
+<p>From a scientific and historical perspective, some scholars believe the Mahabharata war may reflect memories of real ancient conflicts that occurred in early Indian history around 3000–1500 BCE,
+   though the epic itself combines history, mythology, and spiritual philosophy. Archaeological studies in regions around Kurukshetra have found evidence of ancient settlements and warfare during the late Bronze Age and early Iron Age.
+    The descriptions of powerful celestial weapons or astras in the epic are sometimes interpreted symbolically as advanced military technology or exaggerated depictions of destructive weapons such as fire arrows, explosive materials, 
+    or large-scale battlefield strategies. Additionally, the epic includes astronomical references that some researchers analyze to estimate possible historical timelines. While there is no definitive scientific proof that the war occurred exactly as described,
+     many historians believe the Mahabharata may preserve cultural memories of real regional conflicts that were later expanded into a grand epic narrative to convey moral lessons, political struggles, and philosophical teachings about human life and society.</p>
+    </div>
+  </div>
+  <section>
+
+  <div class="image-grid">
+    <img src="static/Mahabhart1.jpg" alt="Mahabharata War Aerial View">
+    <img src="static/mahabhart2.jpg" alt="Mahabharata War Close Up">
+    <img src="static/mahabhart3.jpg" alt="Mahabharata War Satellite Image">
+    <img src="static/mahabhart4.jpg" alt="Mahabharata War Historical Map">
+    <img src="static/mahabhart5.jpg" alt="Mahabharata War Geological Survey">
+    <img src="static/mahabhart7.jpg" alt="Mahabharata War Cultural Depiction">
+  </div> 
+  </section>
+<section class="container">
+  <div class="story show">
+    <h2>Sources & References</h2>
+    <h4>Academic, Archaeological & Satellite-Based Evidence</h4>
+    <p>
+      • Indian Space Research Organisation (ISRO) satellite imagery on Ram Setu<br>
+      • Archaeological Survey of India (ASI) findings at Dwarka & Hastinapur<br>
+      • Rigveda & Mahabharata critical editions<br>
+      • Marine Archaeology Unit, National Institute of Oceanography<br>
+      • Geological Survey of India (GSI) river paleochannel mapping
+    </p>
+    <p style="color:#888; font-size:14px; margin-top:15px;">
+      Disclaimer: Mythological narratives are cultural heritage. Interpretations shown here combine faith, symbolism, and available scientific research.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>Mythos</span> — Where Stories Meet Truth</p>
+</footer>
+<script>
+  const stories = document.querySelectorAll('.story');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  stories.forEach(story => observer.observe(story));
+</script>
+
+
+</body>
+</html>

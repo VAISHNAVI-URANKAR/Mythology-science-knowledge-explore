@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mythology | Myth vs Fact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="myth-fact.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 80px;
+  border-bottom: 1px solid #222;
+  background: #0a0a0a;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.brand {
+  color: #d4af37;
+  letter-spacing: 2px;
+}
+
+nav a {
+  margin-left: 30px;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav .active {
+  color: #d4af37;
+}
+/* HERO */
+.hero {
+  padding: 80px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+}
+
+.hero p {
+  color: #aaa;
+  margin-top: 10px;
+}
+
+/* GRID */
+.card-grid {
+  padding: 0 80px 100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+/* FLIP CARD */
+.card-title {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+  color: #d4af37;
+}
+.flip-card {
+  perspective: 1000px;
+}
+
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 359px;
+  transform-style: preserve-3d;
+  transition: transform 1.15s;
+}
+
+.flip-card:hover .flip-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 30px;
+  border: 1px solid #1c1c1c;
+  background: #0b0b0b;
+  backface-visibility: hidden;
+}
+
+.flip-front h3,
+.flip-back h3 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+.flip-front p,
+.flip-back p {
+  color: #aaa;
+  font-size: 14px;
+}
+.flip-front img,
+.flip-back img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  filter: brightness(0.85);
+}
+
+.flip-front {
+  transform: rotateY(0deg);
+}
+
+.flip-front span {
+  position: absolute;
+  bottom: 20px;
+  color: #d4af37;
+  letter-spacing: 2px;
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+.flip-back span {
+  position: absolute;
+  bottom: 20px;
+  color: #999;
+  letter-spacing: 2px;
+}
+
+/* FOOTER */
+.footer {
+  border-top: 1px solid #222;
+  padding: 60px 80px 30px;
+  background: #050505;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.footer h4 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.footer p, .footer a {
+  color: #aaa;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 12px;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar, .hero, .card-grid {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="brand" href="#" onclick="window.location.href='/home'">✦ MYTHOLOGY</div>
+   <nav>
+    <a href="#" onclick="window.location.href='/stories'">Stories</a>
+    <a href="#" onclick="window.location.href='/videos'">Videos</a>
+    <a class="active" href="#" onclick="window.location.href='/myth-fact'">Myth vs Fact</a>
+    <a href="#" onclick="window.location.href='/profile'">Profile</a>
+    
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Myth vs Fact</h1>
+  <p>Where ancient legends meet modern understanding.</p>
+</section>
+
+<section class="card-grid">
+
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="static/Ram setu.jpg" alt="Ram Setu">
+        <h3 class="card-title"><b> Ram Setu</b></h3>
+        <p>Lord Rama built a divine bridge to Lanka with the help of Vanaras.</p>
+        <span>MYTH</span>
+      </div>
+      <div class="flip-back">
+        <img src="static/Ram setu.jpg" alt="Ram Setu">
+        <h3 class="card-title"><b> Ram Setu</b></h3>
+        <p>A chain of limestone shoals exists between India and Sri Lanka, visible via satellite imagery.</p>
+        <span>FACT</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="static/Mahabhart.jpg" alt="Mahabharata War">
+        <h3 class="card-title"><b> Mahabharata War</b></h3>
+        <p>A colossal war between Pandavas and Kauravas guided by Lord Krishna.</p>
+        <span>MYTH</span>
+      </div>
+      <div class="flip-back">
+        <img src="static/Mahabhart.jpg" alt="Mahabharata War">
+        <h3 class="card-title"><b> Mahabharata War</b></h3>
+        <p>Archaeological findings suggest ancient large-scale conflicts around the Kurukshetra region.</p>
+        <span>FACT</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="static/Samudra manthan.jpg" alt="Samudra Manthan">
+        <h3 class="card-title"><b> Samudra Manthan</b></h3>
+        <p>Gods and demons churned the ocean to obtain Amrit (nectar of immortality).</p>
+        <span>MYTH</span>
+      </div>
+      <div class="flip-back">
+        <img src="static/Samudra manthan.jpg" alt="Samudra Manthan">
+        <h3 class="card-title"><b> Samudra Manthan</b></h3>
+        <p>Symbolic representation of cosmic balance, natural cycles, and extraction of hidden resources.</p>
+        <span>FACT</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="static/vimans.jpg" alt="Vimanas">
+        <h3 class="card-title"><b> Vimanas</b></h3>
+        <p>Ancient flying machines described in Sanskrit texts.</p>
+        <span>MYTH</span>
+      </div>
+      <div class="flip-back">
+        <img src="static/vimans.jpg" alt="Vimanas">
+        <h3 class="card-title"><b> Vimanas</b></h3>
+        <p>Texts may symbolically describe advanced imagination or early engineering concepts.</p>
+        <span>FACT</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="static/Hanuman.jpg" alt="Hanuman and the Sun">
+        <h3 class="card-title"><b> Hanuman & the Sun</b></h3>
+        <p>Hanuman leapt to eat the sun believing it was a fruit.</p>
+        <span>MYTH</span>
+      </div>
+      <div class="flip-back">
+        <img src="static/Hanuman.jpg" alt="Hanuman and the Sun">
+        <h3 class="card-title"><b> Hanuman & the Sun</b></h3>
+        <p>Represents limitless energy, strength, and the human aspiration to reach the impossible.</p>
+        <span>FACT</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="static/Saraswati.jpg" alt="Saraswati River">
+        <h3 class="card-title"><b>Saraswati River</b></h3>
+        <p>A mighty sacred river mentioned in the Vedas that vanished mysteriously.</p>
+        <span>MYTH</span>
+      </div>
+      <div class="flip-back">
+        <img src="static/Saraswati.jpg" alt="Saraswati River">
+        <h3 class="card-title"><b>Saraswati River</b></h3>
+        <p>Satellite imagery shows paleo river channels beneath the Thar Desert.</p>
+        <span>FACT</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="static/dwarka.jpg" alt="Dwarka">
+        <h3 class="card-title"><b>Dwarka</b></h3>
+        <p>Lord Krishna’s golden city submerged under the sea.</p>
+        <span>MYTH</span>
+      </div>
+          <div class="flip-back">
+            <img src="static/dwarka.jpg" alt="Dwarka">
+        <h3 class="card-title"><b>Dwarka</b></h3>
+        <p>Marine archaeology has discovered submerged structures near modern Dwarka.</p>
+        <span>FACT</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-content">
+
+    <div>
+      <h4>MYTHOLOGY</h4>
+      <p>Preserving ancient mythology through immersive storytelling.</p>
+    </div>
+
+    <div>
+      <h4>Support</h4>
+      <p>Email: <a href="mailto:vaishnaviurankar24@gmail.com">support@mythology.com</a></p>
+    </div>
+    <div>
+      <h4>Follow Us</h4>
+      <p><a href="#">Facebook</a></p>
+      <p><a href="#">Twitter</a></p>
+      <p><a href="#">Instagram</a></p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Mythology Science Knowledge Explore . All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>

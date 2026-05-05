@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mythology | Sacred Stories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background:#0b0b0b;
+      color:#eaeaea;
+      line-height:1.7;
+    }
+    header{
+      padding:30px 60px;
+      border-bottom:1px solid #222;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    header h1{
+      font-family:'Cinzel',serif;
+      color:#d4af37;
+      letter-spacing:2px;
+      margin:0;
+    }
+    nav a{
+      color:#bbb;
+      margin-left:25px;
+      text-decoration:none;
+      font-size:14px;
+    }
+    nav a:hover{color:#d4af37;}
+
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:60px 30px;
+    }
+    .story{
+      min-height:100vh; /* full page feel */
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      margin-bottom:0;
+      padding:80px 0;
+      opacity:0;
+      transform:translateY(40px);
+      transition:all 0.8s ease;
+    }
+
+    /* FULL PAGE STORY (default) */
+    .story.full{
+      min-height:100vh;
+    }
+
+    /* HALF PAGE STORY (split layout) */
+    .story.half{
+      min-height:50vh;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    @media(max-width:768px){
+      .story.half{
+        grid-template-columns:1fr;
+      }
+    }
+
+    /* Half-page variant */
+    .story.half{
+      min-height:50vh;
+    }
+    .story.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+    .story img{
+      width:100%;
+      max-height:380px;
+      object-fit:cover;
+      border-radius:10px;
+      margin:25px 0;
+    }
+    .story h2{
+      font-family:'Cinzel',serif;
+      font-size:32px;
+      color:#d4af37;
+      margin-bottom:10px;
+    }
+    .story h4{
+      color:#999;
+      font-weight:400;
+      margin-top:0;
+    }
+
+.image-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:20px;
+  padding:60px 0;
+}
+
+.image-grid img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+    
+
+    .card-content {
+    padding: 25px;
+    align-items: vertical;
+    }
+    
+
+    footer{
+      border-top:1px solid #222;
+      padding:40px;
+      text-align:center;
+      color:#777;
+      font-size:14px;
+    }
+    footer span{color:#d4af37;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 href="#" onclick="window.location.href='/home'">MYTHOLOGY</h1>
+  <nav>
+    <a href="#" onclick="window.location.href='/stories'">Stories</a>
+    <a href="#" onclick="window.location.href='/videos'">Videos</a>
+    <a href="#" onclick="window.location.href='/mythfact'">Myth vs Fact</a>
+    <a href="#" onclick="window.location.href='/profile'">Profile</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="story full">
+    <h2><a href="https://en.wikipedia.org/wiki/Vimana#:~:text=Vim%C4%81na%20are%20mythological%20flying%20palaces,vimana%20flying%20in%20the%20sky." style="color:#d4af37; text-decoration:none;">Vimanas</a></h2>
+    <h4>The Celestial Flying Vehicles</h4>
+    <img src="static/Vimanas.jpg" alt="Vimanas">
+    <h4>Mythological story</h4>
+    <p>In ancient Indian mythology, Vimanas are described as celestial flying vehicles used by gods, sages, and powerful kings to travel through the sky and even between different worlds.</p>
+    <p>These flying machines are mentioned in sacred texts such as the Ramayana, Mahabharata, and later texts like the Vaimanika Shastra. One of the most famous Vimanas is the Pushpaka Vimana,</p> 
+    <p> originally owned by Kubera and later taken by Ravana. According to the Ramayana, after defeating Ravana, Rama used the Pushpaka Vimana to return to Ayodhya with Sita and Lakshmana.</p>
+     <p> These Vimanas are described as self-moving aerial vehicles that could change speed, travel long distances, move in different directions, and sometimes even expand to carry many passengers,</p>
+      <p> showing how ancient storytellers imagined advanced flying technology used by divine beings.</p>
+
+<h4>Scientific Interpretation</h4>
+    <p>From a scientific perspective, the concept of Vimanas can be interpreted as an early human imagination of aerial transportation and advanced aviation technology long before modern airplanes were invented. </p>
+    <p>The descriptions of vehicles flying through the sky, traveling great distances, and carrying multiple passengers resemble many features of modern aircraft and spacecraft, suggesting that ancient civilizations were fascinated by the idea of human flight.</p>
+    <p> Some scholars view Vimanas as symbolic representations of early attempts to understand aerodynamics, propulsion, and mechanical engineering, while others believe they represent imaginative storytelling inspired by natural observations such as birds flying or meteor-like objects moving across the sky. </p>
+    <p>The text Vaimanika Shastra even describes different types of aerial vehicles and materials, though modern scientists generally consider it a later interpretation rather than evidence of real ancient aircraft. Nevertheless, the idea of Vimanas shows how ancient Indian mythology combined creativity,</p>
+    <p> observation of nature, and technological curiosity, reflecting humanity’s long-standing dream of flying and exploring the skies</p>
+  </div>
+  <section class="grid">
+
+  <div class="image-grid">
+    <img src="static/vimans1.jpg" alt="Vimana Aerial View">
+    <img src="static/vimans2.jpg" alt="Vimana Close Up">
+    <img src="static/vimans3.jpg" alt="Vimana Satellite Image">
+    <img src="static/vimans4.jpg" alt="Vimana Historical Map">
+    <img src="static/vimans5.jpg" alt="Vimana Geological Survey">
+    <img src="static/vimans6.jpg" alt="Vimana Cultural Depiction">
+  </div> 
+  <!-- SOURCES -->
+<section class="container">
+  <div class="story show">
+    <h2>Sources & References</h2>
+    <h4>Academic, Archaeological & Satellite-Based Evidence</h4>
+    <p>
+      • Indian Space Research Organisation (ISRO) satellite imagery on Ram Setu<br>
+      • Archaeological Survey of India (ASI) findings at Dwarka & Hastinapur<br>
+      • Rigveda & Mahabharata critical editions<br>
+      • Marine Archaeology Unit, National Institute of Oceanography<br>
+      • Geological Survey of India (GSI) river paleochannel mapping
+    </p>
+    <p style="color:#888; font-size:14px; margin-top:15px;">
+      Disclaimer: Mythological narratives are cultural heritage. Interpretations shown here combine faith, symbolism, and available scientific research.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>Mythos</span> — Where Stories Meet Truth</p>
+</footer>
+<script>
+  const stories = document.querySelectorAll('.story');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  stories.forEach(story => observer.observe(story));
+</script>
+
+
+</body>
+</html>

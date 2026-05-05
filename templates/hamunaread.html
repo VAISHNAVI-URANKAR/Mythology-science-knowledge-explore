@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mythology | Sacred Stories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background:#0b0b0b;
+      color:#eaeaea;
+      line-height:1.7;
+    }
+    header{
+      padding:30px 60px;
+      border-bottom:1px solid #222;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    header h1{
+      font-family:'Cinzel',serif;
+      color:#d4af37;
+      letter-spacing:2px;
+      margin:0;
+    }
+    nav a{
+      color:#bbb;
+      margin-left:25px;
+      text-decoration:none;
+      font-size:14px;
+    }
+    nav a:hover{color:#d4af37;}
+
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:60px 30px;
+    }
+    .story{
+      min-height:100vh; /* full page feel */
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      margin-bottom:0;
+      padding:80px 0;
+      opacity:0;
+      transform:translateY(40px);
+      transition:all 0.8s ease;
+    }
+
+    /* FULL PAGE STORY (default) */
+    .story.full{
+      min-height:100vh;
+    }
+
+    /* HALF PAGE STORY (split layout) */
+    .story.half{
+      min-height:50vh;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    @media(max-width:768px){
+      .story.half{
+        grid-template-columns:1fr;
+      }
+    }
+
+    /* Half-page variant */
+    .story.half{
+      min-height:50vh;
+    }
+    .story.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+    .story img{
+      width:100%;
+      max-height:380px;
+      object-fit:cover;
+      border-radius:10px;
+      margin:25px 0;
+    }
+    .story h2{
+      font-family:'Cinzel',serif;
+      font-size:32px;
+      color:#d4af37;
+      margin-bottom:10px;
+    }
+    .story h4{
+      color:#999;
+      font-weight:400;
+      margin-top:0;
+    }
+
+.image-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:20px;
+  padding:60px 0;
+}
+
+.image-grid img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+    
+
+    .card-content {
+    padding: 25px;
+    align-items: vertical;
+    }
+    
+
+    footer{
+      border-top:1px solid #222;
+      padding:40px;
+      text-align:center;
+      color:#777;
+      font-size:14px;
+    }
+    footer span{color:#d4af37;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 href="#" onclick="window.location.href='/home'">MYTHOLOGY</h1>
+  <nav>
+    <a href="#" onclick="window.location.href='/Stories'">Stories</a>
+    <a href="#" onclick="window.location.href='/Videos'">Videos</a>
+    <a href="#" onclick="window.location.href='/Myth-fact'">Myth vs Fact</a>
+    <a href="#" onclick="window.location.href='/profile'">Profile</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="story full">
+    <h2><a href="https://en.wikipedia.org/wiki/Hanuman" style="color:#d4af37; text-decoration:none;">Hanuman</a></h2>
+    <h4>the Divine Monkey God</h4>
+    <img src="static/hanuman.jpg" alt="Hanuman">
+    <h4>Mythological story</h4>
+    <p>In Hindu mythology, a famous story from the Ramayana describes how Hanuman, as a child, displayed extraordinary strength and divine energy.
+        One morning, the young Hanuman saw the bright rising Sun and mistook it for a ripe fruit glowing in the sky. Believing it to be something he could eat,
+        Hanuman leapt into the sky with immense power to catch it. As he flew toward the Sun, the gods became worried because his action could disturb the balance of the universe.
+        To stop him, Indra struck Hanuman with his thunderbolt weapon called the Vajra, causing Hanuman to fall to the earth and injure his jaw. This incident angered his father,
+        Vayu, who withdrew air from the world, causing all living beings to suffocate. The gods then realized Hanuman’s divine nature and granted him many powerful blessings, 
+        making him one of the strongest and most respected heroes in Hindu mythology.</p>
+
+<h4>Scientific Interpretation</h4>
+<p>From a scientific perspective, this story can be interpreted as a symbolic way ancient storytellers explained natural curiosity, human imagination about the sky,
+and the immense distance and power of the Sun. The Sun appears small and reachable from Earth, especially to a child, but in reality it is about 150 million kilometers 
+away and is a massive ball of extremely hot gases producing enormous energy. The story of Hanuman trying to reach the Sun may symbolize the early human fascination with 
+celestial bodies and the desire to explore the sky, similar to how modern science developed rockets and spacecraft to study space.
+leap toward the Sun can also represent the idea of limitless energy and potential, showing how ancient cultures used mythology to inspire courage, curiosity,
+and the pursuit of knowledge about the universe. In this way, the story blends imagination with observations of nature, demonstrating how myths often reflect humanity’s
+early attempts to understand powerful cosmic phenomena.</p> 
+</div>
+
+  <div class="image-grid">
+    <img src="static/hanuman1.jpg" alt="Hanuman Aerial View">
+    <img src="static/hanuman2.jpg" alt="Hanuman Close Up">
+    <img src="static/hanuman3.jpg" alt="Hanuman Satellite Image">
+    <img src="static/hanuman4.jpg" alt="Hanuman Historical Map">
+    <img src="static/hanuman5.jpg" alt="Hanuman Geological Survey">
+    <img src="static/hanuman6.jpg" alt="Hanuman Cultural Depiction">
+  </div> 
+  <!-- SOURCES -->
+<section class="container">
+  <div class="story show">
+    <h2>Sources & References</h2>
+    <h4>Academic, Archaeological & Satellite-Based Evidence</h4>
+    <p>
+      • Indian Space Research Organisation (ISRO) satellite imagery on Ram Setu<br>
+      • Archaeological Survey of India (ASI) findings at Dwarka & Hastinapur<br>
+      • Rigveda & Mahabharata critical editions<br>
+      • Marine Archaeology Unit, National Institute of Oceanography<br>
+      • Geological Survey of India (GSI) river paleochannel mapping
+    </p>
+    <p style="color:#888; font-size:14px; margin-top:15px;">
+      Disclaimer: Mythological narratives are cultural heritage. Interpretations shown here combine faith, symbolism, and available scientific research.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>Mythos</span> — Where Stories Meet Truth</p>
+</footer>
+<script>
+  const stories = document.querySelectorAll('.story');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  stories.forEach(story => observer.observe(story));
+</script>
+
+
+</body>
+</html>

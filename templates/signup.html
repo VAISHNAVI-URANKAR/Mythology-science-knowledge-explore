@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mythology – Sign Up</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <style>
+    body {
+      background: #000;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .image-section {
+      flex: 1;
+      background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("{{ url_for('static', filename='god.jpg') }}") center/cover no-repeat;
+    }
+
+    .form-section {
+      flex: 1;
+      background: #0b0b0b;
+      padding: 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .logo {
+      color: #d4af37;
+      letter-spacing: 2px;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #aaa;
+      margin-bottom: 40px;
+    }
+
+    form {
+      max-width: 420px;
+    }
+
+    label {
+      font-size: 12px;
+      color: #aaa;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .input-box {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .input-box i {
+      position: absolute;
+      top: 50%;
+      left: 14px;
+      transform: translateY(-50%);
+      color: #555;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 14px 14px 14px 44px;
+      background: transparent;
+      border: 1px solid #333;
+      border-radius: 6px;
+      color: #fff;
+    }
+
+    .primary-btn {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(90deg, #c9a227, #f1d46b);
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .switch {
+      margin-top: 30px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .switch span {
+      color: #d4af37;
+    }
+  </style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="image-section"></div>
+
+  <div class="form-section">
+
+    <div class="logo">✦ MYTHOS</div>
+
+    <h1>Begin Your Journey</h1>
+    <p class="subtitle">Create an account to explore mythology</p>
+
+    <form action="/signup" method="POST">
+
+      <label>Name</label>
+      <div class="input-box">
+        <i class='bx bx-user'></i>
+        <input type="text" name="name" required>
+      </div>
+
+      <label>Email</label>
+      <div class="input-box">
+        <i class='bx bx-envelope'></i>
+        <input type="email" name="email" required>
+      </div>
+
+      <label>Password</label>
+      <div class="input-box">
+        <i class='bx bx-lock'></i>
+        <input type="password" name="password" required>
+      </div>
+
+      <button type="submit" class="primary-btn">Create Account</button>
+
+    </form>
+
+    <p class="switch">
+      Already have an account?
+      <a href="/login"><span>Sign in</span></a>
+    </p>
+
+  </div>
+</div>
+</body>
+</html>

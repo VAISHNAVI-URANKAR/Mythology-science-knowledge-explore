@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mythology | Sacred Stories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background:#0b0b0b;
+      color:#eaeaea;
+      line-height:1.7;
+    }
+    header{
+      padding:30px 60px;
+      border-bottom:1px solid #222;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    header h1{
+      font-family:'Cinzel',serif;
+      color:#d4af37;
+      letter-spacing:2px;
+      margin:0;
+    }
+    nav a{
+      color:#bbb;
+      margin-left:25px;
+      text-decoration:none;
+      font-size:14px;
+    }
+    nav a:hover{color:#d4af37;}
+
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:60px 30px;
+    }
+    .story{
+      min-height:100vh; /* full page feel */
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      margin-bottom:0;
+      padding:80px 0;
+      opacity:0;
+      transform:translateY(40px);
+      transition:all 0.8s ease;
+    }
+
+    /* FULL PAGE STORY (default) */
+    .story.full{
+      min-height:100vh;
+    }
+
+    /* HALF PAGE STORY (split layout) */
+    .story.half{
+      min-height:50vh;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    @media(max-width:768px){
+      .story.half{
+        grid-template-columns:1fr;
+      }
+    }
+
+    /* Half-page variant */
+    .story.half{
+      min-height:50vh;
+    }
+    .story.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+    .story img{
+      width:100%;
+      max-height:380px;
+      object-fit:cover;
+      border-radius:10px;
+      margin:25px 0;
+    }
+    .story h2{
+      font-family:'Cinzel',serif;
+      font-size:32px;
+      color:#d4af37;
+      margin-bottom:10px;
+    }
+    .story h4{
+      color:#999;
+      font-weight:400;
+      margin-top:0;
+    }
+
+    .grid {
+    padding: 0 80px 100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    }
+
+    .card {
+    background: #0b0b0b;
+    border: 1px solid #1c1c1c;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    }
+
+    .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    position: relative;
+    }
+
+    .card-content {
+    padding: 25px;
+    align-items: vertical;
+    }
+    
+
+    footer{
+      border-top:1px solid #222;
+      padding:40px;
+      text-align:center;
+      color:#777;
+      font-size:14px;
+    }
+    footer span{color:#d4af37;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 href="#" onclick="window.location.href='/home'">MYTHOLOGY</h1>
+  <nav>
+    <a href="#" onclick="window.location.href='/stories'">Stories</a>
+    <a href="#" onclick="window.location.href='/videos'">Videos</a>
+    <a href="#" onclick="window.location.href='/myth-fact'">Myth vs Fact</a>
+    <a href="#" onclick="window.location.href='/profile'">Profile</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="story full">
+    <div>
+      <h2><a href="https://en.wikipedia.org/wiki/Samudra_Manthan" style="color:#d4af37; text-decoration:none;">Samudra Manthan</a></h2>
+      <h4>The Churning of the Ocean</h4>
+      <img src="static/Samudra Manthan.jpg" alt="Samudra Manthan">
+    </div>
+    <h4>Mythological story</h4>
+    <div>
+     <p>In Hindu mythology, the Samudra Manthan (Churning of the Ocean) is a cosmic event described in ancient texts like the Bhagavata Purana and Mahabharata,
+ where the gods (Devas) and demons (Asuras) temporarily joined forces to churn the vast cosmic ocean called the Kshira Sagara in search of Amrita.
+ Using Mount Mandara as the churning rod and the great serpent Vasuki as the rope, they began churning the ocean. When the mountain started sinking,
+  Vishnu took the form of the Kurma Avatar to support it on his back. During the churning, many divine treasures emerged including the goddess Lakshmi,
+the celestial horse Uchchaihshravas, the elephant Airavata, the divine physician Dhanvantari, and the deadly poison Halahala, which was consumed by Shiva to save the universe.
+ Finally, the nectar of immortality appeared, leading to a conflict between the Devas and Asuras, symbolizing the eternal struggle between good and evil.</p>
+    </div>
+    <h4>Scientific Interpretation</h4>
+    <div>
+     <p>From a symbolic and scientific perspective, Samudra Manthan can be interpreted as an ancient metaphor for cosmic creation, chemical evolution,
+    and the discovery of valuable resources through intense processes. The ocean represents the vast universe or primordial waters from which life emerged, 
+    while the churning symbolizes large-scale natural processes such as tectonic movements, oceanic mixing, and the evolution of elements and compounds over time.
+    The emergence of poison like Halahala may represent toxic gases or dangerous substances released during geological or chemical transformations,
+    while the appearance of valuable treasures and Amrita can symbolize the discovery of medicines, minerals, and life-sustaining elements through
+    scientific exploration and experimentation. In this way, the Samudra Manthan story reflects how ancient Indian thinkers used mythology to describe 
+    complex natural phenomena, suggesting that progress and valuable discoveries often come only after intense effort, conflict, and transformation within nature.
+     suggesting that progress and valuable discoveries often come only after intense effort, conflict, and transformation within nature.</p>
+    </div>
+    <section class="grid">
+      <div class="card">
+        <img src="static/samudra1.jpg" alt="Samudra Manthan Symbolism">
+        <img src="static/samudra2.jpg" alt="Samudra Manthan Cosmic Creation">
+        <img src="static/samudra3.jpg" alt="Samudra Manthan Chemical Evolution">
+        <img src="static/samudra4.jpg" alt="Samudra Manthan Tectonic Movements">
+        <img src="static/samudra5.jpg" alt="Samudra Manthan Oceanic Mixing">
+        <img src="static/samudra6.jpg" alt="Samudra Manthan Evolution of Elements">
+    </div>
+    </section>
+  <!-- SOURCES -->
+<section class="container">
+  <div class="story show">
+    <h2>Sources & References</h2>
+    <h4>Academic, Archaeological & Satellite-Based Evidence</h4>
+    <p>
+      • Indian Space Research Organisation (ISRO) satellite imagery on Ram Setu<br>
+      • Archaeological Survey of India (ASI) findings at Dwarka & Hastinapur<br>
+      • Rigveda & Mahabharata critical editions<br>
+      • Marine Archaeology Unit, National Institute of Oceanography<br>
+      • Geological Survey of India (GSI) river paleochannel mapping
+    </p>
+    <p style="color:#888; font-size:14px; margin-top:15px;">
+      Disclaimer: Mythological narratives are cultural heritage. Interpretations shown here combine faith, symbolism, and available scientific research.
+    </p>
+  </div>
+</div>
+</section>
+
+<footer>
+  <p>© 2026 <span>Mythos</span> — Where Stories Meet Truth</p>
+</footer>
+<script>
+  const stories = document.querySelectorAll('.story');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  stories.forEach(story => observer.observe(story));
+</script>
+
+
+</body>
+</html>

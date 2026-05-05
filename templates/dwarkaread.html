@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mythology | Sacred Stories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background:#0b0b0b;
+      color:#eaeaea;
+      line-height:1.7;
+    }
+    header{
+      padding:30px 60px;
+      border-bottom:1px solid #222;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    header h1{
+      font-family:'Cinzel',serif;
+      color:#d4af37;
+      letter-spacing:2px;
+      margin:0;
+    }
+    nav a{
+      color:#bbb;
+      margin-left:25px;
+      text-decoration:none;
+      font-size:14px;
+    }
+    nav a:hover{color:#d4af37;}
+
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:60px 30px;
+    }
+    .story{
+      min-height:100vh; /* full page feel */
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      margin-bottom:0;
+      padding:80px 0;
+      opacity:0;
+      transform:translateY(40px);
+      transition:all 0.8s ease;
+    }
+
+    /* FULL PAGE STORY (default) */
+    .story.full{
+      min-height:100vh;
+    }
+
+    /* HALF PAGE STORY (split layout) */
+    .story.half{
+      min-height:50vh;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    @media(max-width:768px){
+      .story.half{
+        grid-template-columns:1fr;
+      }
+    }
+
+    /* Half-page variant */
+    .story.half{
+      min-height:50vh;
+    }
+    .story.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+    .story img{
+      width:100%;
+      max-height:380px;
+      object-fit:cover;
+      border-radius:10px;
+      margin:25px 0;
+    }
+    .story h2{
+      font-family:'Cinzel',serif;
+      font-size:32px;
+      color:#d4af37;
+      margin-bottom:10px;
+    }
+    .story h4{
+      color:#999;
+      font-weight:400;
+      margin-top:0;
+    }
+
+.image-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:20px;
+  padding:60px 0;
+}
+
+.image-grid img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+    
+
+    .card-content {
+    padding: 25px;
+    align-items: vertical;
+    }
+    
+
+    footer{
+      border-top:1px solid #222;
+      padding:40px;
+      text-align:center;
+      color:#777;
+      font-size:14px;
+    }
+    footer span{color:#d4af37;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 href="#" onclick="window.location.href='/home'">MYTHOLOGY</h1>
+  <nav>
+    <a href="#" onclick="window.location.href='/Stories'">Stories</a>
+    <a href="#" onclick="window.location.href='/Videos'">Videos</a>
+    <a href="#" onclick="window.location.href='/Myth-fact'">Myth vs Fact</a>
+    <a href="#" onclick="window.location.href='/profile'">Profile</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="story full">
+    <h2><a href="https://en.wikipedia.org/wiki/Dwarka" style="color:#d4af37; text-decoration:none;">Dwarka</a></h2>
+    <h4>The Lost City of Krishna</h4>
+    <img src="static/dwarka.jpg" alt="Dwarka City">
+    <h4>Mythological Significance</h4>
+    <p>In Hindu mythology, Dwarka is believed to be the magnificent kingdom established by Krishna after he left the city of Mathura to protect
+         his people from repeated attacks by enemies. According to the epic Mahabharata and other Puranic texts,
+          Krishna built a grand and well-planned city called Dwarka on the western coast of India, which was known for its beautiful palaces, 
+          advanced architecture, and strong fortifications. The city was said to be extremely prosperous and protected by the sea on all sides. However,
+           after the end of Krishna’s earthly life and the destruction of his clan, mythology states that the city of Dwarka was gradually swallowed by the ocean 
+           and disappeared beneath the waters of the Arabian Sea, becoming a legendary lost city remembered in Hindu traditions.</p>
+
+    <h4>Scientific Interpretation</h4>
+    <p>From a scientific and archaeological perspective, marine researchers have discovered underwater structures near the modern coastal town of Dwarka in the state of Gujarat.
+         Marine archaeology studies conducted by institutions such as the National Institute of Oceanography have found stone structures, walls, anchors, and other artifacts beneath the sea,
+          suggesting the presence of ancient human settlements in the region thousands of years ago. Scientists believe that changes in sea levels, coastal erosion, 
+          and tectonic activity may have caused parts of these settlements to submerge over time. Geological studies indicate that many coastal cities around the world have been lost due to rising sea levels after the last Ice Age.
+           Although researchers cannot confirm that the underwater ruins belong exactly to the legendary city of Krishna described in mythology, these discoveries show that an ancient port city once existed there and may have been 
+           submerged by natural processes, which could have inspired the mythological story of the lost city of Dwarka.</p>
+  </div>
+  <section class="grid">
+
+  <div class="image-grid">
+    <img src="static/dwarka1.jpg" alt="Dwarka Aerial View">
+    <img src="static/dwarka2.jpg" alt="Dwarka Close Up">
+    <img src="static/dwarka3.jpg" alt="Dwarka Satellite Image">
+    <img src="static/dwarka4.jpg" alt="Dwarka Historical Map">
+    <img src="static/dwarka5.jpg" alt="Dwarka Geological Survey">
+    <img src="static/dwarka6.jpg" alt="Dwarka Cultural Depiction">
+  </div> 
+  <!-- SOURCES -->
+<section class="container">
+  <div class="story show">
+    <h2>Sources & References</h2>
+    <h4>Academic, Archaeological & Satellite-Based Evidence</h4>
+    <p>
+      • Indian Space Research Organisation (ISRO) satellite imagery on Ram Setu<br>
+      • Archaeological Survey of India (ASI) findings at Dwarka & Hastinapur<br>
+      • Rigveda & Mahabharata critical editions<br>
+      • Marine Archaeology Unit, National Institute of Oceanography<br>
+      • Geological Survey of India (GSI) river paleochannel mapping
+    </p>
+    <p style="color:#888; font-size:14px; margin-top:15px;">
+      Disclaimer: Mythological narratives are cultural heritage. Interpretations shown here combine faith, symbolism, and available scientific research.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>Mythos</span> — Where Stories Meet Truth</p>
+</footer>
+<script>
+  const stories = document.querySelectorAll('.story');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  stories.forEach(story => observer.observe(story));
+</script>
+
+
+</body>
+</html>

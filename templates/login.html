@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mythology Login</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .image-section {
+      flex: 1;
+      background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+      ),
+      url("{{ url_for('static', filename='god.jpg') }}") center/cover no-repeat;
+    }
+
+    .login-section {
+      flex: 1;
+      padding: 80px;
+      background: #0b0b0b;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .logo {
+      color: #d4af37;
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #aaa;
+      margin-bottom: 40px;
+    }
+
+    form {
+      max-width: 380px;
+    }
+
+    label {
+      font-size: 12px;
+      color: #aaa;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      background: transparent;
+      border: 1px solid #333;
+      color: #fff;
+      margin-bottom: 20px;
+      border-radius: 6px;
+    }
+
+    .signin-btn {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(90deg, #c9a227, #f1d46b);
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .signup {
+      margin-top: 30px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .signup span {
+      color: #d4af37;
+    }
+
+  </style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="image-section"></div>
+
+  <div class="login-section">
+    <div class="logo">MYTHOLOGY</div>
+
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Sign in to continue your exploration</p>
+
+    <form method="POST" action="/login">
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Password</label>
+      <input type="password" name="password" required>
+
+      <button type="submit" class="signin-btn">Sign In</button>
+    </form>
+
+    <p class="signup">
+      Don’t have an account?
+      <a href="/signup"><span>Sign up</span></a>
+    </p>
+
+  </div>
+</div>
+</body>
+</html>
